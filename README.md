@@ -17,6 +17,8 @@
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/tramstop-skill/?utm_source=github&utm_medium=readme&utm_campaign=tramstop-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/tramstop-skill/?utm_source=github&utm_medium=readme&utm_campaign=tramstop-skill)
+
 ---
 
 ## 为什么叫电车站
