@@ -109,3 +109,5 @@ What it does differently:
 - **Hard rule**: never fabricates your experiences — it asks, or leaves `[TODO]` placeholders.
 
 Install: `git clone https://github.com/alchaincyf/tramstop-skill.git ~/.claude/skills/tramstop-skill` — works with Claude Code, Codex, Cursor, OpenClaw and other Agent-Skills-compatible runtimes.
+
+**花叔的其他作品**：[Bird Album 鸟类图鉴](https://birdalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-tramstop-skill)，世界上每一种鸟一张插画 · [Sea Album 海洋生物图鉴](https://seaalbum.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=footer-tramstop-skill)，按颜色和类别认海洋生物 · [全部作品](https://www.huasheng.ai/works/?utm_source=github&utm_medium=readme&utm_campaign=footer-tramstop-skill)
